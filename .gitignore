@@ -1,0 +1,10 @@
+﻿.vs/
+build/
+__pycache__/
+*.pyc
+*.pyo
+*.exe
+*.dll
+*.lib
+*.exp
+*.suo
